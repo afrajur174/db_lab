@@ -1,2 +1,4 @@
 Database laboratory file upload test.
 The SQL file demonstrates stored procedures, cursors, session variables and transactions.
+
+The revised file confirms that a second version can be committed to the same path.
